@@ -1,0 +1,5 @@
+model,mmproj,image,t,run,image_slice_ms,image_decode_ms,prompt_eval_ms,prompt_eval_tokens,eval_ms,eval_tokens,cpu_temp_after_run
+local_model/my_qwen2-vl-2b-instruct-q2_k.gguf,local_model/mmproj-Qwen2-VL-2B-Instruct-f16.gguf,local_model/28x28_image.png,2,1,531,59,1160.89,14,1364.00,19,N/A
+local_model/my_qwen2-vl-2b-instruct-q2_k.gguf,local_model/mmproj-Qwen2-VL-2B-Instruct-f16.gguf,local_model/28x28_image.png,2,2,575,55,1211.38,14,1529.55,19,N/A
+local_model/my_qwen2-vl-2b-instruct-q2_k.gguf,local_model/mmproj-Qwen2-VL-2B-Instruct-f16.gguf,local_model/28x28_image.png,5,1,202,33,535.76,14,728.74,19,N/A
+local_model/my_qwen2-vl-2b-instruct-q2_k.gguf,local_model/mmproj-Qwen2-VL-2B-Instruct-f16.gguf,local_model/28x28_image.png,5,2,96,33,432.03,14,734.54,19,N/A

@@ -1,0 +1,3 @@
+model,mmproj,image,t,run,image_slice_ms,image_decode_ms,prompt_eval_ms,prompt_eval_tokens,eval_ms,eval_tokens
+local_model/my_qwen2-vl-2b-instruct-q2_k.gguf,local_model/mmproj-Qwen2-VL-2B-Instruct-f16.gguf,local_model/28x28_image.png,2,1,118,66,836.99,14,1554.23,19
+local_model/my_qwen2-vl-2b-instruct-q2_k.gguf,local_model/mmproj-Qwen2-VL-2B-Instruct-f16.gguf,local_model/28x28_image.png,2,2,120,75,889.94,14,1544.73,19

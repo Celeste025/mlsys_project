@@ -1,0 +1,1085 @@
+Graph Count: 1
+Graph Break Count: 0
+Op Count: 25
+Break Reasons:
+Ops per Graph:
+  Ops 1:
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function add>
+    <built-in function getitem>
+Out Guards:
+  Guard 1:
+    Name: "L['self'].layers[14]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[14], 139671378335248)"]
+    Object Weakref: <weakref at 0x7f06e7f2e6d0; to 'Sequential' at 0x7f07c6e41610>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 2:
+    Name: "getattr(L['self'].layers[3], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[3], '0'), 139671378367392)"]
+    Object Weakref: <weakref at 0x7f06e7f32680; to 'Linear' at 0x7f07c6e493a0>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 3:
+    Name: "L['self'].layers[10]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[10], 139671378356016)"]
+    Object Weakref: <weakref at 0x7f06e7f2bef0; to 'Sequential' at 0x7f07c6e46730>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 4:
+    Name: "getattr(L['self'].layers[19], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[19], '0'), 139666006841952)"]
+    Object Weakref: <weakref at 0x7f06e7f4c4f0; to 'Linear' at 0x7f0686b99a60>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 5:
+    Name: "L['self'].layers[9]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[9], 139671378356160)"]
+    Object Weakref: <weakref at 0x7f06e7f2bd10; to 'Sequential' at 0x7f07c6e467c0>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 6:
+    Name: "getattr(L['self'].layers[8], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[8], '0'), 139671378356688)"]
+    Object Weakref: <weakref at 0x7f06e7f37e50; to 'Linear' at 0x7f07c6e469d0>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 7:
+    Name: "getattr(L['self'].layers[10], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[10], '0'), 139671378356208)"]
+    Object Weakref: <weakref at 0x7f06e7f3d860; to 'Linear' at 0x7f07c6e467f0>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 8:
+    Name: "getattr(L['self'].layers[7], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[7], '1'), 139671378356880)"]
+    Object Weakref: <weakref at 0x7f06e82fd630; to 'GELU' at 0x7f07c6e46a90>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 9:
+    Name: "getattr(L['self'].layers[12], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[12], '2'), 139671378355104)"]
+    Object Weakref: <weakref at 0x7f06e7f41540; to 'LayerNorm' at 0x7f07c6e463a0>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 10:
+    Name: "getattr(L['self'].layers[21], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[21], '1'), 139666006842480)"]
+    Object Weakref: <weakref at 0x7f06e7f4cf40; to 'GELU' at 0x7f0686b99c70>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 11:
+    Name: "L['x']"
+    Source: local
+    Create Function: TENSOR_MATCH
+    Guard Types: ['TENSOR_MATCH']
+    Code List: ["hasattr(L['x'], '_dynamo_dynamic_indices') == False"]
+    Object Weakref: <weakref at 0x7f06ee46e6d0; to 'Tensor' at 0x7f0683ef5c70>
+    Guarded Class Weakref: <weakref at 0x7f0688c431d0; to 'torch._C._TensorMeta' at 0x56052519f7b0 (Tensor)>
+  Guard 12:
+    Name: "getattr(L['self'].layers[20], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[20], '3'), 139666006842336)"]
+    Object Weakref: <weakref at 0x7f06e7f4cd10; to 'Dropout' at 0x7f0686b99be0>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 13:
+    Name: "getattr(L['self'].layers[15], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[15], '3'), 139671378334480)"]
+    Object Weakref: <weakref at 0x7f06e7f45540; to 'Dropout' at 0x7f07c6e41310>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 14:
+    Name: "getattr(L['self'].layers[9], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[9], '0'), 139671378356352)"]
+    Object Weakref: <weakref at 0x7f06e7f3d360; to 'Linear' at 0x7f07c6e46880>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 15:
+    Name: "L['self'].layers[18]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[18], 139666006841904)"]
+    Object Weakref: <weakref at 0x7f06e7f2ee00; to 'Sequential' at 0x7f0686b99a30>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 16:
+    Name: "L['self'].layers[12]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[12], 139671378355008)"]
+    Object Weakref: <weakref at 0x7f06e7f2e310; to 'Sequential' at 0x7f07c6e46340>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 17:
+    Name: "L['self'].layers[4]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[4], 139671378367056)"]
+    Object Weakref: <weakref at 0x7f06e7f2b400; to 'Sequential' at 0x7f07c6e49250>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 18:
+    Name: "getattr(L['self'].layers[0], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[0], '1'), 139671378368064)"]
+    Object Weakref: <weakref at 0x7f06e7f30950; to 'GELU' at 0x7f07c6e49640>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 19:
+    Name: "getattr(L['self'].layers[2], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[2], '3'), 139671378367488)"]
+    Object Weakref: <weakref at 0x7f06e7f32540; to 'Dropout' at 0x7f07c6e49400>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 20:
+    Name: "getattr(L['self'].layers[21], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[21], '2'), 139666006842528)"]
+    Object Weakref: <weakref at 0x7f06e7f510e0; to 'LayerNorm' at 0x7f0686b99ca0>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 21:
+    Name: "getattr(L['self'].layers[19], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[19], '3'), 139666006842096)"]
+    Object Weakref: <weakref at 0x7f06e7f4c8b0; to 'Dropout' at 0x7f0686b99af0>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 22:
+    Name: "getattr(L['self'].layers[11], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[11], '0'), 139671378355872)"]
+    Object Weakref: <weakref at 0x7f06e7f3dd60; to 'Linear' at 0x7f07c6e466a0>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 23:
+    Name: "getattr(L['self'].layers[5], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[5], '1'), 139671378366960)"]
+    Object Weakref: <weakref at 0x7f06e7f371d0; to 'GELU' at 0x7f07c6e491f0>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 24:
+    Name: "getattr(L['self'].layers[11], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[11], '1'), 139671378355920)"]
+    Object Weakref: <weakref at 0x7f06e7f3dea0; to 'GELU' at 0x7f07c6e466d0>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 25:
+    Name: "getattr(L['self'].layers[9], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[9], '3'), 139671378356304)"]
+    Object Weakref: <weakref at 0x7f06e7f3d720; to 'Dropout' at 0x7f07c6e46850>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 26:
+    Name: "getattr(L['self'].layers[6], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[6], '3'), 139671378356928)"]
+    Object Weakref: <weakref at 0x7f06e7f37860; to 'Dropout' at 0x7f07c6e46ac0>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 27:
+    Name: "getattr(L['self'].layers[6], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[6], '2'), 139671378357744)"]
+    Object Weakref: <weakref at 0x7f06e7f37770; to 'LayerNorm' at 0x7f07c6e46df0>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 28:
+    Name: ''
+    Source: global
+    Create Function: GRAD_MODE
+    Guard Types: None
+    Code List: None
+    Object Weakref: None
+    Guarded Class Weakref: None
+  Guard 29:
+    Name: "getattr(L['self'].layers[6], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[6], '0'), 139671378357792)"]
+    Object Weakref: <weakref at 0x7f06e7f37540; to 'Linear' at 0x7f07c6e46e20>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 30:
+    Name: "getattr(L['self'].layers[15], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[15], '0'), 139671378335056)"]
+    Object Weakref: <weakref at 0x7f06e7f451d0; to 'Linear' at 0x7f07c6e41550>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 31:
+    Name: "getattr(L['self'].layers[20], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[20], '1'), 139666006842240)"]
+    Object Weakref: <weakref at 0x7f06e7f4cb30; to 'GELU' at 0x7f0686b99b80>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 32:
+    Name: "L['self'].layers[23]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[23], 139666006843104)"]
+    Object Weakref: <weakref at 0x7f06e7f307c0; to 'Sequential' at 0x7f0686b99ee0>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 33:
+    Name: "getattr(L['self'].layers[17], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[17], '2'), 139671378245856)"]
+    Object Weakref: <weakref at 0x7f06e7f45d60; to 'LayerNorm' at 0x7f07c6e2b8e0>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 34:
+    Name: "getattr(L['self'].layers[12], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[12], '3'), 139671378354960)"]
+    Object Weakref: <weakref at 0x7f06e7f41680; to 'Dropout' at 0x7f07c6e46310>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 35:
+    Name: "getattr(L['self'].layers[4], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[4], '0'), 139671378367248)"]
+    Object Weakref: <weakref at 0x7f06e7f32b80; to 'Linear' at 0x7f07c6e49310>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 36:
+    Name: "getattr(L['self'].layers[4], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[4], '1'), 139671378367104)"]
+    Object Weakref: <weakref at 0x7f06e7f32cc0; to 'GELU' at 0x7f07c6e49280>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 37:
+    Name: "getattr(L['self'].layers[3], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[3], '1'), 139671378367440)"]
+    Object Weakref: <weakref at 0x7f06e7f327c0; to 'GELU' at 0x7f07c6e493d0>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 38:
+    Name: "L['self'].layers[7]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[7], 139671378356640)"]
+    Object Weakref: <weakref at 0x7f06e7f2b9a0; to 'Sequential' at 0x7f07c6e469a0>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 39:
+    Name: "L['self'].layers[15]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[15], 139671378334288)"]
+    Object Weakref: <weakref at 0x7f06e7f2e8b0; to 'Sequential' at 0x7f07c6e41250>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 40:
+    Name: "getattr(L['self'].layers[1], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[1], '1'), 139671378367920)"]
+    Object Weakref: <weakref at 0x7f06e7f30d60; to 'GELU' at 0x7f07c6e495b0>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 41:
+    Name: "getattr(L['self'].layers[23], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[23], '2'), 139666006843008)"]
+    Object Weakref: <weakref at 0x7f06e7f51950; to 'LayerNorm' at 0x7f0686b99e80>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 42:
+    Name: "getattr(L['self'].layers[12], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[12], '0'), 139671378355200)"]
+    Object Weakref: <weakref at 0x7f06e7f412c0; to 'Linear' at 0x7f07c6e46400>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 43:
+    Name: "getattr(L['self'].layers[3], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[3], '2'), 139671378367296)"]
+    Object Weakref: <weakref at 0x7f06e7f32900; to 'LayerNorm' at 0x7f07c6e49340>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 44:
+    Name: "getattr(L['self'].layers[22], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[22], '3'), 139666006842816)"]
+    Object Weakref: <weakref at 0x7f06e7f515e0; to 'Dropout' at 0x7f0686b99dc0>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 45:
+    Name: ''
+    Source: global
+    Create Function: DEFAULT_DEVICE
+    Guard Types: ['DEFAULT_DEVICE']
+    Code List: ['utils_device.CURRENT_DEVICE == None']
+    Object Weakref: None
+    Guarded Class Weakref: None
+  Guard 46:
+    Name: "getattr(L['self'].layers[20], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[20], '0'), 139666006842192)"]
+    Object Weakref: <weakref at 0x7f06e7f4c9f0; to 'Linear' at 0x7f0686b99b50>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 47:
+    Name: "getattr(L['self'].layers[2], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[2], '0'), 139671378367728)"]
+    Object Weakref: <weakref at 0x7f06e7f32180; to 'Linear' at 0x7f07c6e494f0>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 48:
+    Name: "getattr(L['self'].layers[23], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[23], '3'), 139666006843056)"]
+    Object Weakref: <weakref at 0x7f06e7f51a90; to 'Dropout' at 0x7f0686b99eb0>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 49:
+    Name: "L['self'].attention"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].attention, 139666006843152)"]
+    Object Weakref: <weakref at 0x7f06e7f229a0; to 'MultiheadAttention' at 0x7f0686b99f10>
+    Guarded Class Weakref: <weakref at 0x7f0688184d60; to 'type' at 0x5605256eacc0 (MultiheadAttention)>
+  Guard 50:
+    Name: "getattr(L['self'].layers[5], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[5], '0'), 139671378366912)"]
+    Object Weakref: <weakref at 0x7f06e7f37130; to 'Linear' at 0x7f07c6e491c0>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 51:
+    Name: "getattr(L['self'].layers[22], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[22], '1'), 139666006842720)"]
+    Object Weakref: <weakref at 0x7f06e7f51400; to 'GELU' at 0x7f0686b99d60>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 52:
+    Name: "getattr(L['self'].layers[14], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[14], '1'), 139671378335824)"]
+    Object Weakref: <weakref at 0x7f06e7f41db0; to 'GELU' at 0x7f07c6e41850>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 53:
+    Name: "getattr(L['self'].layers[9], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[9], '1'), 139671378356400)"]
+    Object Weakref: <weakref at 0x7f06e7f3d4a0; to 'GELU' at 0x7f07c6e468b0>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 54:
+    Name: ''
+    Source: global
+    Create Function: TORCH_FUNCTION_STATE
+    Guard Types: None
+    Code List: None
+    Object Weakref: None
+    Guarded Class Weakref: None
+  Guard 55:
+    Name: "L['self'].layers[5]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[5], 139671378366768)"]
+    Object Weakref: <weakref at 0x7f06e7f2b5e0; to 'Sequential' at 0x7f07c6e49130>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 56:
+    Name: "getattr(L['self'].layers[22], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[22], '0'), 139666006842672)"]
+    Object Weakref: <weakref at 0x7f06e7f51310; to 'Linear' at 0x7f0686b99d30>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 57:
+    Name: "getattr(L['self'].layers[1], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[1], '3'), 139671378367824)"]
+    Object Weakref: <weakref at 0x7f06e7f32040; to 'Dropout' at 0x7f07c6e49550>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 58:
+    Name: "getattr(L['self'].layers[15], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[15], '2'), 139671378334672)"]
+    Object Weakref: <weakref at 0x7f06e7f45400; to 'LayerNorm' at 0x7f07c6e413d0>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 59:
+    Name: ''
+    Source: global
+    Create Function: DETERMINISTIC_ALGORITHMS
+    Guard Types: None
+    Code List: None
+    Object Weakref: None
+    Guarded Class Weakref: None
+  Guard 60:
+    Name: "getattr(L['self'].layers[17], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[17], '0'), 139671378333120)"]
+    Object Weakref: <weakref at 0x7f06e7f45b30; to 'Linear' at 0x7f07c6e40dc0>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 61:
+    Name: "getattr(L['self'].layers[23], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[23], '0'), 139666006842912)"]
+    Object Weakref: <weakref at 0x7f06e7f51720; to 'Linear' at 0x7f0686b99e20>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 62:
+    Name: "getattr(L['self'].layers[4], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[4], '3'), 139671378367008)"]
+    Object Weakref: <weakref at 0x7f06e7f32f40; to 'Dropout' at 0x7f07c6e49220>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 63:
+    Name: "getattr(L['self'].layers[18], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[18], '3'), 139666006841856)"]
+    Object Weakref: <weakref at 0x7f06e7f4c3b0; to 'Dropout' at 0x7f0686b99a00>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 64:
+    Name: "getattr(L['self'].layers[18], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[18], '1'), 139666006841760)"]
+    Object Weakref: <weakref at 0x7f06e7f4c180; to 'GELU' at 0x7f0686b999a0>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 65:
+    Name: "getattr(L['self'].layers[8], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[8], '3'), 139671378356448)"]
+    Object Weakref: <weakref at 0x7f06e7f3d270; to 'Dropout' at 0x7f07c6e468e0>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 66:
+    Name: "getattr(L['self'].layers[10], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[10], '3'), 139671378355968)"]
+    Object Weakref: <weakref at 0x7f06e7f3dc20; to 'Dropout' at 0x7f07c6e46700>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 67:
+    Name: "L['self'].layers[19]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[19], 139666006842144)"]
+    Object Weakref: <weakref at 0x7f06e7f2eef0; to 'Sequential' at 0x7f0686b99b20>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 68:
+    Name: "L['self'].layers[1]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[1], 139671378367680)"]
+    Object Weakref: <weakref at 0x7f06e7f22e50; to 'Sequential' at 0x7f07c6e494c0>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 69:
+    Name: "getattr(L['self'].layers[19], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[19], '1'), 139666006842000)"]
+    Object Weakref: <weakref at 0x7f06e7f4c630; to 'GELU' at 0x7f0686b99a90>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 70:
+    Name: "L['self'].layers[11]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[11], 139671378355152)"]
+    Object Weakref: <weakref at 0x7f06e7f2b180; to 'Sequential' at 0x7f07c6e463d0>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 71:
+    Name: "getattr(L['self'].layers[17], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[17], '1'), 139671378333024)"]
+    Object Weakref: <weakref at 0x7f06e7f45c70; to 'GELU' at 0x7f07c6e40d60>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 72:
+    Name: "L['self'].layers"
+    Source: local_nn_module
+    Create Function: SEQUENCE_LENGTH
+    Guard Types: ['TYPE_MATCH', 'SEQUENCE_LENGTH']
+    Code List: ["___check_type_id(L['self'].layers, 94580103057248)", "len(L['self'].layers) == 24"]
+    Object Weakref: <weakref at 0x7f06e7f22810; to 'ModuleList' at 0x7f07c6e49700>
+    Guarded Class Weakref: <weakref at 0x7f06881b2ea0; to 'type' at 0x560525720f60 (ModuleList)>
+  Guard 73:
+    Name: "getattr(L['self'].layers[7], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[7], '0'), 139671378356832)"]
+    Object Weakref: <weakref at 0x7f06e7f379a0; to 'Linear' at 0x7f07c6e46a60>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 74:
+    Name: "getattr(L['self'].layers[9], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[9], '2'), 139671378356256)"]
+    Object Weakref: <weakref at 0x7f06e7f3d5e0; to 'LayerNorm' at 0x7f07c6e46820>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 75:
+    Name: "getattr(L['self'].layers[22], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[22], '2'), 139666006842768)"]
+    Object Weakref: <weakref at 0x7f06e7f514f0; to 'LayerNorm' at 0x7f0686b99d90>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 76:
+    Name: "L['self'].layers[17]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[17], 139666019251632)"]
+    Object Weakref: <weakref at 0x7f06e7f2ec20; to 'Sequential' at 0x7f068776f5b0>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 77:
+    Name: "getattr(L['self'].layers[16], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[16], '3'), 139671378333456)"]
+    Object Weakref: <weakref at 0x7f06e7f459f0; to 'Dropout' at 0x7f07c6e40f10>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 78:
+    Name: "L['self'].layers[6]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[6], 139671378356976)"]
+    Object Weakref: <weakref at 0x7f06e7f2b7c0; to 'Sequential' at 0x7f07c6e46af0>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 79:
+    Name: "L['self'].layers"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers, 139671378368256)"]
+    Object Weakref: <weakref at 0x7f06e7f22810; to 'ModuleList' at 0x7f07c6e49700>
+    Guarded Class Weakref: <weakref at 0x7f06881b2ea0; to 'type' at 0x560525720f60 (ModuleList)>
+  Guard 80:
+    Name: "getattr(L['self'].layers[20], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[20], '2'), 139666006842288)"]
+    Object Weakref: <weakref at 0x7f06e7f4cc20; to 'LayerNorm' at 0x7f0686b99bb0>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 81:
+    Name: "L['self'].layers[21]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[21], 139666006842624)"]
+    Object Weakref: <weakref at 0x7f06e7f30400; to 'Sequential' at 0x7f0686b99d00>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 82:
+    Name: "getattr(L['self'].layers[16], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[16], '0'), 139671378334096)"]
+    Object Weakref: <weakref at 0x7f06e7f45630; to 'Linear' at 0x7f07c6e41190>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 83:
+    Name: "L['self'].layers[13]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[13], 139671378337600)"]
+    Object Weakref: <weakref at 0x7f06e7f2e4f0; to 'Sequential' at 0x7f07c6e41f40>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 84:
+    Name: "getattr(L['self'].layers[21], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[21], '0'), 139666006842432)"]
+    Object Weakref: <weakref at 0x7f06e7f4ce00; to 'Linear' at 0x7f0686b99c40>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 85:
+    Name: "getattr(L['self'].layers[14], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[14], '3'), 139671378335440)"]
+    Object Weakref: <weakref at 0x7f06e7f45090; to 'Dropout' at 0x7f07c6e416d0>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 86:
+    Name: "L['self'].layers[16]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[16], 139671378333264)"]
+    Object Weakref: <weakref at 0x7f06e7f2ea40; to 'Sequential' at 0x7f07c6e40e50>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 87:
+    Name: "getattr(L['self'].layers[10], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[10], '1'), 139671378356064)"]
+    Object Weakref: <weakref at 0x7f06e7f3d9a0; to 'GELU' at 0x7f07c6e46760>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 88:
+    Name: "getattr(L['self'].layers[10], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[10], '2'), 139671378356112)"]
+    Object Weakref: <weakref at 0x7f06e7f3dae0; to 'LayerNorm' at 0x7f07c6e46790>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 89:
+    Name: "getattr(L['self'].layers[11], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[11], '2'), 139671378355248)"]
+    Object Weakref: <weakref at 0x7f06e7f41040; to 'LayerNorm' at 0x7f07c6e46430>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 90:
+    Name: "getattr(L['self'].layers[7], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[7], '3'), 139671378356784)"]
+    Object Weakref: <weakref at 0x7f06e7f37d10; to 'Dropout' at 0x7f07c6e46a30>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 91:
+    Name: "getattr(L['self'].layers[12], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[12], '1'), 139671378355056)"]
+    Object Weakref: <weakref at 0x7f06e7f41400; to 'GELU' at 0x7f07c6e46370>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 92:
+    Name: "getattr(L['self'].layers[15], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[15], '1'), 139671378334864)"]
+    Object Weakref: <weakref at 0x7f06e7f452c0; to 'GELU' at 0x7f07c6e41490>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 93:
+    Name: "getattr(L['self'].layers[23], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[23], '1'), 139666006842960)"]
+    Object Weakref: <weakref at 0x7f06e7f51810; to 'GELU' at 0x7f0686b99e50>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 94:
+    Name: "getattr(L['self'].layers[1], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[1], '2'), 139671378367776)"]
+    Object Weakref: <weakref at 0x7f06e7f30ea0; to 'LayerNorm' at 0x7f07c6e49520>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 95:
+    Name: "getattr(L['self'].layers[16], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[16], '1'), 139671378333904)"]
+    Object Weakref: <weakref at 0x7f06e7f45770; to 'GELU' at 0x7f07c6e410d0>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 96:
+    Name: "getattr(L['self'].layers[18], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[18], '2'), 139666006841808)"]
+    Object Weakref: <weakref at 0x7f06e7f4c2c0; to 'LayerNorm' at 0x7f0686b999d0>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 97:
+    Name: "L['self'].layers[3]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[3], 139671378367200)"]
+    Object Weakref: <weakref at 0x7f06e7f226d0; to 'Sequential' at 0x7f07c6e492e0>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 98:
+    Name: "getattr(L['self'].layers[13], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[13], '1'), 139671378354912)"]
+    Object Weakref: <weakref at 0x7f06e7f41900; to 'GELU' at 0x7f07c6e462e0>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 99:
+    Name: "getattr(L['self'].layers[16], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[16], '2'), 139671378333648)"]
+    Object Weakref: <weakref at 0x7f06e7f458b0; to 'LayerNorm' at 0x7f07c6e40fd0>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 100:
+    Name: "getattr(L['self'].layers[21], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[21], '3'), 139666006842576)"]
+    Object Weakref: <weakref at 0x7f06e7f511d0; to 'Dropout' at 0x7f0686b99cd0>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 101:
+    Name: "L['self'].layers[22]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[22], 139666006842864)"]
+    Object Weakref: <weakref at 0x7f06e7f305e0; to 'Sequential' at 0x7f0686b99df0>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 102:
+    Name: "getattr(L['self'].layers[14], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[14], '2'), 139671378335632)"]
+    Object Weakref: <weakref at 0x7f06e7f41ef0; to 'LayerNorm' at 0x7f07c6e41790>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 103:
+    Name: "getattr(L['self'].layers[13], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[13], '3'), 139671378341952)"]
+    Object Weakref: <weakref at 0x7f06e7f41b80; to 'Dropout' at 0x7f07c6e43040>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 104:
+    Name: "getattr(L['self'].layers[1], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[1], '0'), 139671378367872)"]
+    Object Weakref: <weakref at 0x7f06e7f30c20; to 'Linear' at 0x7f07c6e49580>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 105:
+    Name: "getattr(L['self'].layers[8], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[8], '2'), 139671378356592)"]
+    Object Weakref: <weakref at 0x7f06e7f3d130; to 'LayerNorm' at 0x7f07c6e46970>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 106:
+    Name: "L['self']"
+    Source: local
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'], 139671378370464)"]
+    Object Weakref: <weakref at 0x7f06e7f7fbd0; to 'OptimizableModel' at 0x7f07c6e49fa0>
+    Guarded Class Weakref: <weakref at 0x7f07c6e3cbd0; to 'type' at 0x560525d17f10 (OptimizableModel)>
+  Guard 107:
+    Name: "getattr(L['self'].layers[13], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[13], '0'), 139671378354864)"]
+    Object Weakref: <weakref at 0x7f06e7f417c0; to 'Linear' at 0x7f07c6e462b0>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 108:
+    Name: "L['self'].layers[0]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[0], 139671378368016)"]
+    Object Weakref: <weakref at 0x7f06e7f225e0; to 'Sequential' at 0x7f07c6e49610>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 109:
+    Name: ''
+    Source: shape_env
+    Create Function: SHAPE_ENV
+    Guard Types: None
+    Code List: None
+    Object Weakref: None
+    Guarded Class Weakref: None
+  Guard 110:
+    Name: "getattr(L['self'].layers[14], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[14], '0'), 139671378337408)"]
+    Object Weakref: <weakref at 0x7f06e7f41c70; to 'Linear' at 0x7f07c6e41e80>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 111:
+    Name: "getattr(L['self'].layers[0], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[0], '3'), 139671378367968)"]
+    Object Weakref: <weakref at 0x7f06e7f30b30; to 'Dropout' at 0x7f07c6e495e0>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 112:
+    Name: "getattr(L['self'].layers[5], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[5], '2'), 139671378366816)"]
+    Object Weakref: <weakref at 0x7f06e7f37310; to 'LayerNorm' at 0x7f07c6e49160>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 113:
+    Name: "getattr(L['self'].layers[3], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[3], '3'), 139671378367344)"]
+    Object Weakref: <weakref at 0x7f06e7f32a40; to 'Dropout' at 0x7f07c6e49370>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 114:
+    Name: "getattr(L['self'].layers[8], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[8], '1'), 139671378356544)"]
+    Object Weakref: <weakref at 0x7f06e7f3d040; to 'GELU' at 0x7f07c6e46940>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 115:
+    Name: "L['self'].layers[20]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[20], 139666006842384)"]
+    Object Weakref: <weakref at 0x7f06e7f2e090; to 'Sequential' at 0x7f0686b99c10>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 116:
+    Name: "getattr(L['self'].layers[5], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[5], '3'), 139671378366864)"]
+    Object Weakref: <weakref at 0x7f06e7f37450; to 'Dropout' at 0x7f07c6e49190>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 117:
+    Name: "getattr(L['self'].layers[0], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[0], '0'), 139671378368160)"]
+    Object Weakref: <weakref at 0x7f06e7f308b0; to 'Linear' at 0x7f07c6e496a0>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 118:
+    Name: "getattr(L['self'].layers[19], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[19], '2'), 139666006842048)"]
+    Object Weakref: <weakref at 0x7f06e7f4c770; to 'LayerNorm' at 0x7f0686b99ac0>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 119:
+    Name: "getattr(L['self'].layers[18], '0')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[18], '0'), 139666006841712)"]
+    Object Weakref: <weakref at 0x7f06e7f4c090; to 'Linear' at 0x7f0686b99970>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 120:
+    Name: "getattr(L['self'].layers[17], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[17], '3'), 139671379006368)"]
+    Object Weakref: <weakref at 0x7f06e7f45ea0; to 'Dropout' at 0x7f07c6ee53a0>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 121:
+    Name: "getattr(L['self'].layers[6], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[6], '1'), 139671378357696)"]
+    Object Weakref: <weakref at 0x7f06e7f37680; to 'GELU' at 0x7f07c6e46dc0>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 122:
+    Name: "L['self'].layers[2]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[2], 139671378367536)"]
+    Object Weakref: <weakref at 0x7f06e7f22590; to 'Sequential' at 0x7f07c6e49430>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 123:
+    Name: "L['self'].layers[8]"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].layers[8], 139671378356496)"]
+    Object Weakref: <weakref at 0x7f06e7f2bb80; to 'Sequential' at 0x7f07c6e46910>
+    Guarded Class Weakref: <weakref at 0x7f06881b2d60; to 'type' at 0x5605257203e0 (Sequential)>
+  Guard 124:
+    Name: "getattr(L['self'].layers[11], '3')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[11], '3'), 139671378355296)"]
+    Object Weakref: <weakref at 0x7f06e7f41180; to 'Dropout' at 0x7f07c6e46460>
+    Guarded Class Weakref: <weakref at 0x7f0688168590; to 'type' at 0x560525760370 (Dropout)>
+  Guard 125:
+    Name: "L['self'].final"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(L['self'].final, 139666006843248)"]
+    Object Weakref: <weakref at 0x7f06e7f22540; to 'Linear' at 0x7f0686b99f70>
+    Guarded Class Weakref: <weakref at 0x7f06881cb1d0; to 'type' at 0x560525502930 (Linear)>
+  Guard 126:
+    Name: "getattr(L['self'].layers[2], '1')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[2], '1'), 139671378367584)"]
+    Object Weakref: <weakref at 0x7f06e7f322c0; to 'GELU' at 0x7f07c6e49460>
+    Guarded Class Weakref: <weakref at 0x7f0688184ae0; to 'type' at 0x5605256e7970 (GELU)>
+  Guard 127:
+    Name: "getattr(L['self'].layers[0], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[0], '2'), 139671378368112)"]
+    Object Weakref: <weakref at 0x7f06e7f30a40; to 'LayerNorm' at 0x7f07c6e49670>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 128:
+    Name: "getattr(L['self'].layers[13], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[13], '2'), 139671378354576)"]
+    Object Weakref: <weakref at 0x7f06e7f41a40; to 'LayerNorm' at 0x7f07c6e46190>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 129:
+    Name: "getattr(L['self'].layers[2], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[2], '2'), 139671378367632)"]
+    Object Weakref: <weakref at 0x7f06e7f32400; to 'LayerNorm' at 0x7f07c6e49490>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 130:
+    Name: "getattr(L['self'].layers[7], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[7], '2'), 139671378356736)"]
+    Object Weakref: <weakref at 0x7f06e7f37bd0; to 'LayerNorm' at 0x7f07c6e46a00>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+  Guard 131:
+    Name: "getattr(L['self'].layers[4], '2')"
+    Source: local_nn_module
+    Create Function: NN_MODULE
+    Guard Types: ['ID_MATCH']
+    Code List: ["___check_obj_id(getattr(L['self'].layers[4], '2'), 139671378367152)"]
+    Object Weakref: <weakref at 0x7f06e7f32e00; to 'LayerNorm' at 0x7f07c6e492b0>
+    Guarded Class Weakref: <weakref at 0x7f0688160ea0; to 'type' at 0x56052575ae00 (LayerNorm)>
+Compile Times: TorchDynamo compilation metrics:
+Function                           Runtimes (s)
+-------------------------------  --------------
+_compile.<locals>.compile_inner          0.4049
+OutputGraph.call_user_compiler           0.0001

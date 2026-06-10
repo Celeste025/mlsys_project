@@ -1,0 +1,11 @@
+model,mmproj,image,t,run,image_slice_ms,image_decode_ms,prompt_eval_ms,prompt_eval_tokens,eval_ms,eval_tokens,cpu_temp_after_run
+models/Qwen2.5-VL-3B-Instruct-q4_k_m.gguf,models/Qwen2.5-VL-3B-Instruct-mmproj-f16.gguf,models/flower_small.jpg,4,1,6985,7928,16487.35,83,14427.46,100,44
+models/Qwen2.5-VL-3B-Instruct-q4_k_m.gguf,models/Qwen2.5-VL-3B-Instruct-mmproj-f16.gguf,models/flower_small.jpg,4,2,6979,7937,16493.82,83,14452.90,100,46
+models/Qwen2.5-VL-3B-Instruct-q4_k_m.gguf,models/Qwen2.5-VL-3B-Instruct-mmproj-f16.gguf,models/flower_small.jpg,4,3,7012,7959,16521.05,83,14413.25,100,47
+models/Qwen2.5-VL-3B-Instruct-q4_k_m.gguf,models/Qwen2.5-VL-3B-Instruct-mmproj-f16.gguf,models/flower_small.jpg,4,4,7007,7970,16531.69,83,14510.07,100,48
+models/Qwen2.5-VL-3B-Instruct-q4_k_m.gguf,models/Qwen2.5-VL-3B-Instruct-mmproj-f16.gguf,models/flower_small.jpg,4,5,7021,7946,16522.15,83,14389.48,100,48
+models/Qwen2.5-VL-3B-Instruct-q4_k_m.gguf,models/Qwen2.5-VL-3B-Instruct-mmproj-f16.gguf,models/flower_small.jpg,6,1,6989,7591,16216.22,83,17932.06,100,48
+models/Qwen2.5-VL-3B-Instruct-q4_k_m.gguf,models/Qwen2.5-VL-3B-Instruct-mmproj-f16.gguf,models/flower_small.jpg,6,2,6955,7599,16178.41,83,17863.63,100,48
+models/Qwen2.5-VL-3B-Instruct-q4_k_m.gguf,models/Qwen2.5-VL-3B-Instruct-mmproj-f16.gguf,models/flower_small.jpg,6,3,6964,7605,16190.33,83,17859.87,100,48
+models/Qwen2.5-VL-3B-Instruct-q4_k_m.gguf,models/Qwen2.5-VL-3B-Instruct-mmproj-f16.gguf,models/flower_small.jpg,6,4,6958,7649,16225.73,83,17928.76,100,48
+models/Qwen2.5-VL-3B-Instruct-q4_k_m.gguf,models/Qwen2.5-VL-3B-Instruct-mmproj-f16.gguf,models/flower_small.jpg,6,5,6952,7634,16259.93,83,17956.49,100,48

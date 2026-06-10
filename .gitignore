@@ -1,0 +1,45 @@
+# Nested upstream clones (not part of this archive)
+**/.git/
+
+# Large dirs — not backed up (re-clone upstream or re-download locally)
+/toolchains/
+/SpecEE/
+/PowerInfer/
+/ggml/
+/mbw-master/
+/test_gdb/
+/*.zip
+
+# Models, builds, logs
+**/local_model/
+**/local_models/
+**/build/
+**/build_debug/
+**/build_new/
+**/cmake-out/
+**/log/
+
+# Upstream fork trees (only selected files are force-added)
+/llama.cpp/
+/llama.cpp_wrj/
+/llama.cpp_rk3588/
+/llama.cpp.qwen2.5vl/
+/T-MAC/
+
+# et-nanogpt: code only
+et-nanogpt/third-party/
+et-nanogpt/cmake-out/
+et-nanogpt/draft/
+et-nanogpt/*.pt
+et-nanogpt/*.pte
+
+# torch_compile: scripts and text reports only
+torch_compile/torch_compile_debug/
+torch_compile/report.sqlite
+torch_compile/report.nsys-rep
+torch_compile/model.onnx
+
+__pycache__/
+*.py[cod]
+.vscode/
+.DS_Store
